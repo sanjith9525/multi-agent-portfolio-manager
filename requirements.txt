@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langgraph
+mcp
+streamlit
+pandas
+python-dotenv
+tavily-python
+openai
+
